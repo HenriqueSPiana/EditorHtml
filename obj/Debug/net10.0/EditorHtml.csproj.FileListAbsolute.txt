@@ -1,0 +1,14 @@
+C:\git\EditorHtml\bin\Debug\net10.0\EditorHtml.exe
+C:\git\EditorHtml\bin\Debug\net10.0\EditorHtml.deps.json
+C:\git\EditorHtml\bin\Debug\net10.0\EditorHtml.runtimeconfig.json
+C:\git\EditorHtml\bin\Debug\net10.0\EditorHtml.dll
+C:\git\EditorHtml\bin\Debug\net10.0\EditorHtml.pdb
+C:\git\EditorHtml\obj\Debug\net10.0\EditorHtml.GeneratedMSBuildEditorConfig.editorconfig
+C:\git\EditorHtml\obj\Debug\net10.0\EditorHtml.AssemblyInfoInputs.cache
+C:\git\EditorHtml\obj\Debug\net10.0\EditorHtml.AssemblyInfo.cs
+C:\git\EditorHtml\obj\Debug\net10.0\EditorHtml.csproj.CoreCompileInputs.cache
+C:\git\EditorHtml\obj\Debug\net10.0\EditorHtml.dll
+C:\git\EditorHtml\obj\Debug\net10.0\refint\EditorHtml.dll
+C:\git\EditorHtml\obj\Debug\net10.0\EditorHtml.pdb
+C:\git\EditorHtml\obj\Debug\net10.0\EditorHtml.genruntimeconfig.cache
+C:\git\EditorHtml\obj\Debug\net10.0\ref\EditorHtml.dll
