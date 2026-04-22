@@ -7,6 +7,7 @@ C:\git\EditorHtml\obj\Debug\net10.0\EditorHtml.GeneratedMSBuildEditorConfig.edit
 C:\git\EditorHtml\obj\Debug\net10.0\EditorHtml.AssemblyInfoInputs.cache
 C:\git\EditorHtml\obj\Debug\net10.0\EditorHtml.AssemblyInfo.cs
 C:\git\EditorHtml\obj\Debug\net10.0\EditorHtml.csproj.CoreCompileInputs.cache
+C:\git\EditorHtml\obj\Debug\net10.0\EditorHtml.sourcelink.json
 C:\git\EditorHtml\obj\Debug\net10.0\EditorHtml.dll
 C:\git\EditorHtml\obj\Debug\net10.0\refint\EditorHtml.dll
 C:\git\EditorHtml\obj\Debug\net10.0\EditorHtml.pdb

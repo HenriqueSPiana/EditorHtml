@@ -41,7 +41,7 @@ namespace EditorHtml
                 else
                 {
                     Console.ForegroundColor = ConsoleColor.Black;
-                    Console.WriteLine(words[i]);
+                    Console.Write(words[i]);
                     Console.Write(" ");
                 }
             }

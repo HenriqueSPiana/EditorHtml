@@ -3,6 +3,8 @@ using System.Net.NetworkInformation;
 
 namespace EditorHtml
 {
+
+
     public static class Menu
     {
         public static void Show()
@@ -21,10 +23,12 @@ namespace EditorHtml
 
         public static void HandleMenuOption(short option)
         {
+            string teste = @"teste<strong>testando</strong>";
+
             switch (option)
             {
                 case 1: Editor.Show(); break;
-                case 2: Viewer.Show(""); break;
+                case 2: Viewer.Show(teste); break;
                 case 0:
                     {
                         Console.Clear();
